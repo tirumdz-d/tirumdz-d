@@ -32,7 +32,7 @@
  <h2>Languages</2>
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,kotlin,html,css,js,ts,golang,python,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,kotlin,html,css,js,rust,ts,golang,python,cpp,rs&theme=dark" />
 </p>
 
  <h2>Database</h2>
