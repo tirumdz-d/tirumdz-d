@@ -18,7 +18,7 @@
 - Interested in Minecraft servers and Anticheat bypass
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksandweight&weight=700&pause=1000&color=F76E09&width=435&lines=Java+Developer;Rust+Developer;Gay;TypeScript+Developer;Js+Final+boss;Python+God;F*ck+you+C%2B%2B;HTML+MY+LOVEEEE;Kotlin+%3D+Java;Minecraft+Cheater;Cheat+Developer" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Quicksandweight&weight=700&size=29&duration=4948&pause=1000&color=F76E09&width=675&height=75&lines=Java+Developer;Rust+Developer;Gay;TypeScript+Developer;Js+Final+boss;Python+God;F*ck+you+C%2B%2B;HTML+MY+LOVEEEE;Kotlin+%3D+Java;Minecraft+Cheater;Cheat+Developer" alt="Typing SVG" /></a>
 
 ---
 <div align="center">
